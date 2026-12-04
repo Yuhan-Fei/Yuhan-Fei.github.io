@@ -85,28 +85,28 @@ Zhang J *, <b>Fei Y *</b>, Sun L <sup>#</sup>, Zhang Q C <sup>#</sup>. Advances 
 <b>Fei Y</b>, Mao Y, Shen C, Wang R, Zhang H, Huang J <sup>#</sup>. WPMIAS: Whole-degradome-based Plant MicroRNA-target Interaction Analysis Server. <b><i>Bioinformatics</i></b>, 36(6): 1937–1939, 2020.
 </p>
 <p align="justify" >
-6.	<b>Fei Y</b>, Wang R, Li H, Liu S, Zhang H, Huang J <sup>#</sup>. DPMIND: degradome-based plant miRNA-target interaction and network database. <b><i>Bioinformatics</i></b>, 34(9): 1618–1620, 2018.
+<b>Fei Y</b>, Wang R, Li H, Liu S, Zhang H, Huang J <sup>#</sup>. DPMIND: degradome-based plant miRNA-target interaction and network database. <b><i>Bioinformatics</i></b>, 34(9): 1618–1620, 2018.
 </p>
 <p align="justify" >
-7.	Zhang B, <b>Fei Y</b>, Feng J, Zhu X, Wang R, Xiao H, Zhang H, Huang J <sup>#</sup>. RiceNCexp: a rice non-coding RNA co-expression atlas based on massive RNA-seq and small-RNA seq data. <b><i>Journal of Experimental Botany</i></b>, 73(18): 6068–6077, 2022.
+Zhang B, <b>Fei Y</b>, Feng J, Zhu X, Wang R, Xiao H, Zhang H, Huang J <sup>#</sup>. RiceNCexp: a rice non-coding RNA co-expression atlas based on massive RNA-seq and small-RNA seq data. <b><i>Journal of Experimental Botany</i></b>, 73(18): 6068–6077, 2022.
 </p>
 <p align="justify" >
-8.	Wan G, Yan J, <b>Fei Y</b>, Pagano D J, Kennedy S <sup>#</sup>. A Conserved NRDE-2/MTR-4 Complex Mediates Nuclear RNAi in Caenorhabditis elegans <b><i>Genetics</i></b>, 216(4): 1071-1085, 2020.
+Wan G, Yan J, <b>Fei Y</b>, Pagano D J, Kennedy S <sup>#</sup>. A Conserved NRDE-2/MTR-4 Complex Mediates Nuclear RNAi in Caenorhabditis elegans <b><i>Genetics</i></b>, 216(4): 1071-1085, 2020.
 </p>
 <p align="justify" >
-9.	Wang R, Yang Z, <b>Fei Y</b>, Feng J, Zhu H, Huang F, Zhang H, Huang J <sup>#</sup>. Construction and analysis of degradome-dependent microRNA regulatory networks in soybean. <b><i>BMC Genomics</i></b>, 20(1): 534, 2019.
+Wang R, Yang Z, <b>Fei Y</b>, Feng J, Zhu H, Huang F, Zhang H, Huang J <sup>#</sup>. Construction and analysis of degradome-dependent microRNA regulatory networks in soybean. <b><i>BMC Genomics</i></b>, 20(1): 534, 2019.
 </p>
 <p align="justify" >
-10. Shi B *, An K *, Wang Y, <b>Fei Y</b>, Guo C, Zhang Q C, Yang Y, Tian X, Kan Q <sup>#</sup>. RNA structural dynamics modulate EGFR-TKI resistance through controlling YRDC translation in NSCLC cells. <b><i>Genomics, Proteomics & Bioinformatics</i></b>, 21(4): 850–865, 2023.
+Shi B *, An K *, Wang Y, <b>Fei Y</b>, Guo C, Zhang Q C, Yang Y, Tian X, Kan Q <sup>#</sup>. RNA structural dynamics modulate EGFR-TKI resistance through controlling YRDC translation in NSCLC cells. <b><i>Genomics, Proteomics & Bioinformatics</i></b>, 21(4): 850–865, 2023.
 </p>
 <p align="justify" >
-11.	Feng Z, Feng J, Zhang B, <b>Fei Y</b>, Zhang, H, Huang J <sup>#</sup>. PhasiHunter: a robust phased siRNA regulatory cascade mining tool based on multiple reference sequences. <b><i>Bioinformatics</i></b>, 39(11): btad676, 2023.
+Feng Z, Feng J, Zhang B, <b>Fei Y</b>, Zhang, H, Huang J <sup>#</sup>. PhasiHunter: a robust phased siRNA regulatory cascade mining tool based on multiple reference sequences. <b><i>Bioinformatics</i></b>, 39(11): btad676, 2023.
 </p>
 <p align="justify" >
-12.	Shukla A *, Yan J *, Pagano D J, Dodson A E, <b>Fei Y</b>, Gorham J, Seidman J G, Wickens M, Kennedy S <sup>#</sup>. poly(UG)-tailed RNAs in genome protection and epigenetic inheritance. <b><i>Nature</i></b>, 582(7811): 283–288, 2020.
+Shukla A *, Yan J *, Pagano D J, Dodson A E, <b>Fei Y</b>, Gorham J, Seidman J G, Wickens M, Kennedy S <sup>#</sup>. poly(UG)-tailed RNAs in genome protection and epigenetic inheritance. <b><i>Nature</i></b>, 582(7811): 283–288, 2020.
 </p>
 <p align="justify" >
-13.	Wan G <sup>#</sup>, Bajaj L, Fields B, Dodson A E, Pagano D J, <b>Fei Y</b>, Kennedy S <sup>#</sup>. ZSP-1 is a Z Granule Surface Protein Required for Z Granule Fluidity and Germline Immortality in C. elegans. <b><i>EMBO Journal</i></b>, 40(3): e105612, 2021.
+Wan G <sup>#</sup>, Bajaj L, Fields B, Dodson A E, Pagano D J, <b>Fei Y</b>, Kennedy S <sup>#</sup>. ZSP-1 is a Z Granule Surface Protein Required for Z Granule Fluidity and Germline Immortality in C. elegans. <b><i>EMBO Journal</i></b>, 40(3): e105612, 2021.
 </p>
 
 Fundings
