@@ -109,32 +109,24 @@ Shukla A *, Yan J *, Pagano D J, Dodson A E, <b>Fei Y</b>, Gorham J, Seidman J G
 Wan G <sup>#</sup>, Bajaj L, Fields B, Dodson A E, Pagano D J, <b>Fei Y</b>, Kennedy S <sup>#</sup>. ZSP-1 is a Z Granule Surface Protein Required for Z Granule Fluidity and Germline Immortality in C. elegans. <b><i>EMBO Journal</i></b>, 40(3): e105612, 2021.
 </p>
 
-Fundings
-======
-<p align="justify" >
-National Natural Science Foundation of China, 2027/01-2030/12
-</p>
-<p align="justify" >
-National Natural Science Foundation of China, 2022/01-2024/12
-</p>
-<p align="justify" >
-Beijing Natural Science Foundation, 2023/01-2024/12
-</p>
-<p align="justify" >
-China Postdoctoral Science Foundation, 2021/06-2023/06
-</p>
-<p align="justify" >
-China Pharmaceutical University’s Xingyao Leading Scholar Program, 2025/12-Present
-</p>
-
 Patents
 ======
-<p align="justify" >
-Methods, Systems, Storage Media, and Devices for Predicting the Interaction between Small Molecules and RNA, CN202510263239.6, 2025
-</p>
-<p align="justify" >
-Particle Swarm Optimization Algorithm with Cross-Border Reset Mechanism, CN201710073144.3, 2017
-</p>
+1. Methods, Systems, Storage Media, and Devices for Predicting the Interaction between Small Molecules and RNA, CN202510263239.6, 2025
+
+2. Particle Swarm Optimization Algorithm with Cross-Border Reset Mechanism, CN201710073144.3, 2017
+
+Fundings
+======
+1. National Natural Science Foundation of China, 2027/01-2030/12
+
+2. National Natural Science Foundation of China, 2022/01-2024/12
+
+3. Beijing Natural Science Foundation, 2023/01-2024/12
+
+4. China Postdoctoral Science Foundation, 2021/06-2023/06
+
+5. China Pharmaceutical University’s Xingyao Leading Scholar Program, 2025/12-Present
+
 
 Positions
 ======
