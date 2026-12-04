@@ -31,7 +31,7 @@ M.S. in Computer Science and Technology, Nanjing Agricultural University
 B.S. in Communication Engineering, Nanjing University of Posts and Telecommunications
 
 
-Professional Experience
+Experience
 ======
 * 2025/12-Present  
 Professor, School of Pharmacy, China Pharmaceutical University
@@ -116,7 +116,6 @@ Fundings
 3. Beijing Natural Science Foundation, 2023/01-2024/12
 4. China Postdoctoral Science Foundation, 2021/06-2023/06
 5. China Pharmaceutical University’s Xingyao Leading Scholar Program, 2025/12-Present
-
 
 Patents
 ======
