@@ -112,28 +112,21 @@ Wan G <sup>#</sup>, Bajaj L, Fields B, Dodson A E, Pagano D J, <b>Fei Y</b>, Ken
 Patents
 ======
 1. Methods, Systems, Storage Media, and Devices for Predicting the Interaction between Small Molecules and RNA, CN202510263239.6, 2025
-
 2. Particle Swarm Optimization Algorithm with Cross-Border Reset Mechanism, CN201710073144.3, 2017
 
 Fundings
 ======
 1. National Natural Science Foundation of China, 2027/01-2030/12
-
 2. National Natural Science Foundation of China, 2022/01-2024/12
-
 3. Beijing Natural Science Foundation, 2023/01-2024/12
-
 4. China Postdoctoral Science Foundation, 2021/06-2023/06
-
 5. China Pharmaceutical University’s Xingyao Leading Scholar Program, 2025/12-Present
 
 
 Positions
 ======
 1. Youth Member of the Committee on Artificial Intelligence and Life Sciences, Bioinformatics Society of China, 2023-Present
-
 2. Youth Member of the Committee on Bioinformatics and Genomics, Bioinformatics Society of China, 2023-Present
-
 3. Chair of the Graduate Student Association at the College of Information Science and Technology (Currently the College of Artificial Intelligence), Nanjing Agricultural University, 2015–2016
 
 
