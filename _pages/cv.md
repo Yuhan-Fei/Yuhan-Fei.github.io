@@ -70,19 +70,19 @@ Publications
 ======
 *: Co-first author, #: Corresponding author
 <p align="justify" >
-1. <b>Fei Y *</b>, Wang P *, Zhang J *, Shan X, Cai Z, Ma J, Wang Y <sup>#</sup>, Zhang Q C <sup>#</sup>. Predicting small molecule–RNA interactions without RNA tertiary structures. <b><i>Nature Biotechnology</i></b>, 2026.
+<b>Fei Y *</b>, Wang P *, Zhang J *, Shan X, Cai Z, Ma J, Wang Y <sup>#</sup>, Zhang Q C <sup>#</sup>. Predicting small molecule–RNA interactions without RNA tertiary structures. <b><i>Nature Biotechnology</i></b>, 2026.
 </p>
 <p align="justify" >
-2. Mu K *, <b>Fei Y *,<sup>#</sup></b>, Xu Y, Zhang Q C <sup>#</sup>. RASP v2.0: an updated atlas for RNA structure probing data. <b><i>Nucleic Acids Research</i></b>, 53(D1): D211–D219, 2025.
+Mu K *, <b>Fei Y *,<sup>#</sup></b>, Xu Y, Zhang Q C <sup>#</sup>. RASP v2.0: an updated atlas for RNA structure probing data. <b><i>Nucleic Acids Research</i></b>, 53(D1): D211–D219, 2025.
 </p>
 <p align="justify" >
-3. Zhang J *, <b>Fei Y *</b>, Sun L <sup>#</sup>, Zhang Q C <sup>#</sup>. Advances and opportunities in RNA structure experimental determination and computational modeling. <b><i>Nature Methods</i></b>, 19(10): 1193–1207, 2022.
+Zhang J *, <b>Fei Y *</b>, Sun L <sup>#</sup>, Zhang Q C <sup>#</sup>. Advances and opportunities in RNA structure experimental determination and computational modeling. <b><i>Nature Methods</i></b>, 19(10): 1193–1207, 2022.
 </p>
 <p align="justify" >
-4.	<b>Fei Y</b>, Feng J, Wang R, Zhang B, Zhang H, Huang J <sup>#</sup>. PhasiRNAnalyzer: an integrated analyser for plant phased siRNA. <b><i>RNA Biology</i></b>, 18(11): 1622–1629, 2021.
+<b>Fei Y</b>, Feng J, Wang R, Zhang B, Zhang H, Huang J <sup>#</sup>. PhasiRNAnalyzer: an integrated analyser for plant phased siRNA. <b><i>RNA Biology</i></b>, 18(11): 1622–1629, 2021.
 </p>
 <p align="justify" >
-5.	<b>Fei Y</b>, Mao Y, Shen C, Wang R, Zhang H, Huang J <sup>#</sup>. WPMIAS: Whole-degradome-based Plant MicroRNA-target Interaction Analysis Server. <b><i>Bioinformatics</i></b>, 36(6): 1937–1939, 2020.
+<b>Fei Y</b>, Mao Y, Shen C, Wang R, Zhang H, Huang J <sup>#</sup>. WPMIAS: Whole-degradome-based Plant MicroRNA-target Interaction Analysis Server. <b><i>Bioinformatics</i></b>, 36(6): 1937–1939, 2020.
 </p>
 <p align="justify" >
 6.	<b>Fei Y</b>, Wang R, Li H, Liu S, Zhang H, Huang J <sup>#</sup>. DPMIND: degradome-based plant miRNA-target interaction and network database. <b><i>Bioinformatics</i></b>, 34(9): 1618–1620, 2018.
